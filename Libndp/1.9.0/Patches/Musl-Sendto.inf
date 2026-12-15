@@ -1,0 +1,18 @@
+ID
+    Musl-Sendto
+AUTHOR
+    oreo639 <oreo6391@gmail.com>
+DATE
+    2025-03-15
+TITLE
+    libndp: fix incompatible pointer types with gcc14 and musl
+DESCRIPTION
+    Changes libndp/libndp.c.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    0c8afbc93caf5565ec79b19a1fd8ee37cc657602501aa4909d8d2c6ed0205e0d207f62cb2cb481442f535af4aae39298085f3d50d14bc25e7d054c0b329c2755
+ORDER
+    10
+STRIPLEVEL
+    1
