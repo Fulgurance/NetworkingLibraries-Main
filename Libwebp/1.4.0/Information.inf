@@ -16,46 +16,40 @@ KERNELDEPENDENCIES
 OPTIONS
     name: Libjpeg-Turbo
     description: Enable libjpeg-turbo support
-    active: false
     dependencies:
         @MultimediaLibraries-Main:Libjpeg-Turbo>=3.0.0
     kernelDependencies:
 
     name: Libpng
     description: Enable libpng support
-    active: false
     dependencies:
         @GraphicsLibraries-Main:Libpng>=1.6.40
     kernelDependencies:
 
     name: Libtiff
     description: Enable libtiff support
-    active: false
     dependencies:
         @GraphicsLibraries-Main:Libtiff>=4.5.1
     kernelDependencies:
 
     name: Sdl12-Compat
     description: Enable sdl12-compat support for improved 3D acceleration
-    active: false
     dependencies:
         @MultimediaLibraries-Main:Sdl12-Compat>=1.2.64
     kernelDependencies:
 
     name: Freeglut
     description: Enable freeglut support
-    active: false
     dependencies:
         @GraphicsLibraries-Main:Freeglut>=3.4.0
     kernelDependencies:
 
     name: Giflib
     description: Enable giflib support
-    active: false
     dependencies:
         @GraphicsLibraries-Main:Giflib>=5.2.1
     kernelDependencies:
 
 UNIQUEDEPENDENCIES
-UNIQUEOPTIONS
+OPTIONGROUPS
 ALLOWCODEPENDENCIES

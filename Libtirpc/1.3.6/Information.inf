@@ -16,11 +16,10 @@ KERNELDEPENDENCIES
 OPTIONS
     name: Mit-Krb5
     description: Enable mit-krb5 support
-    active: false
     dependencies:
         @NetworkingSoftwares-Main:Mit-Krb5>=1.21.2
     kernelDependencies:
 
 UNIQUEDEPENDENCIES
-UNIQUEOPTIONS
+OPTIONGROUPS
 ALLOWCODEPENDENCIES
