@@ -12,44 +12,33 @@ WEBSITE
     https://chromium.googlesource.com/webm/libwebp
 DEPENDENCIES
         @SystemBase-Main:SystemBase>=0.2.0
-KERNELDEPENDENCIES
 OPTIONS
     name: Libjpeg-Turbo
     description: Enable libjpeg-turbo support
     dependencies:
         @MultimediaLibraries-Main:Libjpeg-Turbo>=3.0.0
-    kernelDependencies:
 
     name: Libpng
     description: Enable libpng support
     dependencies:
         @GraphicsLibraries-Main:Libpng>=1.6.40
-    kernelDependencies:
 
     name: Libtiff
     description: Enable libtiff support
     dependencies:
         @GraphicsLibraries-Main:Libtiff>=4.5.1
-    kernelDependencies:
 
     name: Sdl12-Compat
     description: Enable sdl12-compat support for improved 3D acceleration
     dependencies:
         @MultimediaLibraries-Main:Sdl12-Compat>=1.2.64
-    kernelDependencies:
 
     name: Freeglut
     description: Enable freeglut support
     dependencies:
         @GraphicsLibraries-Main:Freeglut>=3.4.0
-    kernelDependencies:
 
     name: Giflib
     description: Enable giflib support
     dependencies:
         @GraphicsLibraries-Main:Giflib>=5.2.1
-    kernelDependencies:
-
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

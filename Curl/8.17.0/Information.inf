@@ -12,15 +12,9 @@ WEBSITE
     https://curl.se/
 DEPENDENCIES
         @NetworkingLibraries-Main:Libpsl>=0.21.5
-KERNELDEPENDENCIES
 OPTIONS
     name: Make-Ca
     description: Enable make-ca support for certificates
     active: true
     dependencies:
         @SecuritySoftwares-Main:Make-Ca>=1.12.0
-    kernelDependencies:
-
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

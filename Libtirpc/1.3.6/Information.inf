@@ -12,14 +12,8 @@ WEBSITE
     https://sourceforge.net/projects/libtirpc/
 DEPENDENCIES
         @SystemBase-Main:SystemBase>=0.2.0
-KERNELDEPENDENCIES
 OPTIONS
     name: Mit-Krb5
     description: Enable mit-krb5 support
     dependencies:
         @NetworkingSoftwares-Main:Mit-Krb5>=1.21.2
-    kernelDependencies:
-
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES
