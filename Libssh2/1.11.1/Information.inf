@@ -11,4 +11,4 @@ DESCRIPTION
 WEBSITE
     https://libssh2.org
 DEPENDENCIES
-        @SecuritySoftwares-Main:Openssl>=3.4.0
+    @SecuritySoftwares-Main:Openssl>=3.4.0

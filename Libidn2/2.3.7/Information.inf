@@ -11,7 +11,7 @@ DESCRIPTION
 WEBSITE
     https://www.gnu.org/software/libidn/#TOClibidn2
 DEPENDENCIES
-        @SystemBase-Main:SystemBase>=0.2.0
+    @SystemBase-Main:SystemBase>=0.2.0
 OPTIONS
     name: Libunistring
     description: Enable libunistring support
