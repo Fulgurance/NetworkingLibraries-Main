@@ -1,5 +1,3 @@
-PORT
-    NetworkingLibraries-Main
 NAME
     Libssh2
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Client-side C library implementing the SSH2 protocol
+    Adds client-side SSH connections, authentication and file transfers to C applications.
 WEBSITE
     https://libssh2.org
 DEPENDENCIES

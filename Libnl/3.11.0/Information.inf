@@ -1,5 +1,3 @@
-PORT
-    NetworkingLibraries-Main
 NAME
     Libnl
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Netlink Library Suite
+    Exchanges configuration and status messages with the Linux kernel through Netlink.
 WEBSITE
     https://github.com/thom311/libnl
 DEPENDENCIES

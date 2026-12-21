@@ -1,5 +1,3 @@
-PORT
-    NetworkingLibraries-Main
 NAME
     Hiredis
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Minimalistic C client for Redis
+    Connects C applications to Redis and parses replies from the database server.
 WEBSITE
     https://github.com/redis/hiredis
 DEPENDENCIES

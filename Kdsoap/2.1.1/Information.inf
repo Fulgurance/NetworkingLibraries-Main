@@ -1,5 +1,3 @@
-PORT
-    NetworkingLibraries-Main
 NAME
     Kdsoap
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    A Qt-based client-side and server-side SOAP component
+    Builds SOAP clients and services for Qt applications using web service descriptions.
 WEBSITE
     https://github.com/KDAB/KDSoap
 DEPENDENCIES

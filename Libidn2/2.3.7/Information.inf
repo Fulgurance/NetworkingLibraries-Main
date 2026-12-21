@@ -1,5 +1,3 @@
-PORT
-    NetworkingLibraries-Main
 NAME
     Libidn2
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Implementation of the IDNA2008 and TR46 specifications
+    Converts internationalised domain names between Unicode and DNS-compatible forms.
 WEBSITE
     https://www.gnu.org/software/libidn/#TOClibidn2
 DEPENDENCIES

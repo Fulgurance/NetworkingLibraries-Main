@@ -1,5 +1,3 @@
-PORT
-    NetworkingLibraries-Main
 NAME
     Libpsl
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    C library for the Public Suffix List
+    Identifies public suffixes and registrable domain names for web clients and services.
 WEBSITE
     https://github.com/rockdaboot/libpsl
 DEPENDENCIES
