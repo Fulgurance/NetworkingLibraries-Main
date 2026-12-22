@@ -40,3 +40,9 @@ OPTIONS
     description: Enable giflib support
     dependencies:
         @GraphicsLibraries-Main:Giflib>=5.2.1
+ALLOWEDLOCALTOOLS
+    name: Autogen
+    type: Script
+    location: Source
+    path: autogen.sh
+    phases: Configure
