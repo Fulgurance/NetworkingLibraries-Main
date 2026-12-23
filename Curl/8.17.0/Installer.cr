@@ -3,12 +3,13 @@ class Target < ISM::Software
     def configure
         super
 
-        runConfigureCommand(arguments:  "--prefix=/usr              \
-                                    --disable-static            \
-                                    --with-openssl              \
-                                    --enable-threaded-resolver  \
-                                    --with-ca-path=/etc/ssl/certs",
-                        path:       buildPath)
+        runLocalTool(name: "Configure",
+                     arguments: "--prefix=/usr              \
+                                 --disable-static            \
+                                 --with-openssl              \
+                                 --enable-threaded-resolver  \
+                                 --with-ca-path=/etc/ssl/certs",
+                     path: buildPath)
     end
 
     def build

@@ -41,8 +41,17 @@ OPTIONS
     dependencies:
         @GraphicsLibraries-Main:Giflib>=5.2.1
 ALLOWEDLOCALTOOLS
+    name: Configure
+    type: Script
+    location: Source
+    path: configure
+    phases: Configure
     name: Autogen
     type: Script
     location: Source
     path: autogen.sh
+    phases: Configure
+ALLOWEDARGUMENTS
+    tool: Configure
+    sequence: --prefix=/usr --enable-libwebpmux --enable-libwebpdemux --enable-libwebpdecoder --enable-libwebpextras --enable-swap-16bit-csp --disable-static
     phases: Configure

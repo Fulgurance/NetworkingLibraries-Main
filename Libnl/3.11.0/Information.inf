@@ -10,3 +10,13 @@ WEBSITE
     https://github.com/thom311/libnl
 DEPENDENCIES
     @Utilities-Main:Flex>=2.6.4
+ALLOWEDLOCALTOOLS
+    name: Configure
+    type: Script
+    location: Source
+    path: configure
+    phases: Configure
+ALLOWEDARGUMENTS
+    tool: Configure
+    sequence: --prefix=/usr --sysconfdir=/etc --disable-static
+    phases: Configure

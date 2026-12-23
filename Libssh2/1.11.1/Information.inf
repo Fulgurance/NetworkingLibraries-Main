@@ -10,3 +10,13 @@ WEBSITE
     https://libssh2.org
 DEPENDENCIES
     @SecuritySoftwares-Main:Openssl>=3.4.0
+ALLOWEDLOCALTOOLS
+    name: Configure
+    type: Script
+    location: Source
+    path: configure
+    phases: Configure
+ALLOWEDARGUMENTS
+    tool: Configure
+    sequence: --prefix=/usr --disable-docker-tests --disable-static
+    phases: Configure

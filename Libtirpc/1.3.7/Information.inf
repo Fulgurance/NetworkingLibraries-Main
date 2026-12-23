@@ -15,3 +15,13 @@ OPTIONS
     description: Enable mit-krb5 support
     dependencies:
         @NetworkingSoftwares-Main:Mit-Krb5>=1.21.2
+ALLOWEDLOCALTOOLS
+    name: Configure
+    type: Script
+    location: Source
+    path: configure
+    phases: Configure
+ALLOWEDARGUMENTS
+    tool: Configure
+    sequence: --prefix=/usr --sysconfdir=/etc --disable-static --disable-gssapi
+    phases: Configure

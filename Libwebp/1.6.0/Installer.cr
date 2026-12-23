@@ -4,16 +4,17 @@ class Target < ISM::Software
         super
 
         runLocalTool(name: "Autogen",
-                path:   buildPath)
+                     path: buildPath)
 
-        runConfigureCommand(arguments:  "--prefix=/usr          \
-                                    --enable-libwebpmux     \
-                                    --enable-libwebpdemux   \
-                                    --enable-libwebpdecoder \
-                                    --enable-libwebpextras  \
-                                    --enable-swap-16bit-csp \
-                                    --disable-static",
-                        path:       buildPath)
+        runLocalTool(name: "Configure",
+                     arguments: "--prefix=/usr          \
+                                 --enable-libwebpmux     \
+                                 --enable-libwebpdemux   \
+                                 --enable-libwebpdecoder \
+                                 --enable-libwebpextras  \
+                                 --enable-swap-16bit-csp \
+                                 --disable-static",
+                     path: buildPath)
     end
 
     def build

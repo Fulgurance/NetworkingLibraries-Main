@@ -16,3 +16,13 @@ OPTIONS
     active: true
     dependencies:
         @BaseLibraries-Main:Libxml2>=2.10.4
+ALLOWEDLOCALTOOLS
+    name: Configure
+    type: Script
+    location: Source
+    path: configure
+    phases: Configure
+ALLOWEDARGUMENTS
+    tool: Configure
+    sequence: --prefix=/usr --disable-static --enable-lib-only --disable-doc
+    phases: Configure

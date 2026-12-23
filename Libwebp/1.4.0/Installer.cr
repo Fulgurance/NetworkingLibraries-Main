@@ -3,14 +3,15 @@ class Target < ISM::Software
     def configure
         super
 
-        runConfigureCommand(arguments:  "--prefix=/usr          \
-                                    --enable-libwebpmux     \
-                                    --enable-libwebpdemux   \
-                                    --enable-libwebpdecoder \
-                                    --enable-libwebpextras  \
-                                    --enable-swap-16bit-csp \
-                                    --disable-static",
-                        path:       buildPath)
+        runLocalTool(name: "Configure",
+                     arguments: "--prefix=/usr          \
+                                 --enable-libwebpmux     \
+                                 --enable-libwebpdemux   \
+                                 --enable-libwebpdecoder \
+                                 --enable-libwebpextras  \
+                                 --enable-swap-16bit-csp \
+                                 --disable-static",
+                     path: buildPath)
     end
 
     def build
