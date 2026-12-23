@@ -10,3 +10,6 @@ WEBSITE
     https://www.tcpdump.org
 DEPENDENCIES
     @SystemBase-Main:SystemBase>=0.2.0
+KERNELDEPENDENCIES
+    CONFIG_NET
+    CONFIG_PACKET
