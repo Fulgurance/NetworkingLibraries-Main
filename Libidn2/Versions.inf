@@ -3,5 +3,6 @@ MULTIPLEVERSIONS
 VERSIONS
     name: Main
     releases:
+        2.3.4
         2.3.7
         2.3.8

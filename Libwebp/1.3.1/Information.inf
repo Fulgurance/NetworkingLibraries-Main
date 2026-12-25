@@ -14,7 +14,7 @@ OPTIONS
     name: Libjpeg-Turbo
     description: Enable libjpeg-turbo support
     dependencies:
-        @MultimediaLibraries-Main:Libjpeg-Turbo>=3.0.0
+        @GraphicsLibraries-Main:Libjpeg-Turbo>=3.0.0
 
     name: Libpng
     description: Enable libpng support
