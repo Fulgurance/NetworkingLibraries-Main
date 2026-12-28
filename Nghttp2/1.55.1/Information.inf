@@ -10,11 +10,20 @@ WEBSITE
     https://github.com/nghttp2/nghttp2
 DEPENDENCIES
     @SystemBase-Main:SystemBase>=0.2.0
+BUILDDEPENDENCIES
+    @SystemBase-Main:SystemBase>=0.2.0
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make
 OPTIONS
     name: Libxml2
     description: Enable libxml2 support
     active: true
     dependencies:
+        @BaseLibraries-Main:Libxml2>=2.10.4
+    buildDependencies:
         @BaseLibraries-Main:Libxml2>=2.10.4
 ALLOWEDLOCALTOOLS
     name: Configure

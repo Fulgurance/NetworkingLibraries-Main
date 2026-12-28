@@ -8,5 +8,10 @@ DESCRIPTION
     Implements SSH sessions and secure file transfers for client and server applications.
 WEBSITE
     https://www.libssh.org
-DEPENDENCIES
+BUILDDEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make

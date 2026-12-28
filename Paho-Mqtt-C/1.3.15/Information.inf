@@ -8,5 +8,10 @@ DESCRIPTION
     Connects C applications to MQTT brokers for publishing and receiving messages.
 WEBSITE
     https://github.com/eclipse/paho.mqtt.c
-DEPENDENCIES
+BUILDDEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make
