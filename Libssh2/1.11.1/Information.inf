@@ -12,10 +12,15 @@ DEPENDENCIES
     @SecuritySoftwares-Main:Openssl>=3.4.0
 BUILDDEPENDENCIES
     @SecuritySoftwares-Main:Openssl>=3.4.0
+
     @Shells-Main:Bash
+
     @ProgrammingTools-Main:Binutils
+
     @Utilities-Main:Coreutils
+
     @ProgrammingTools-Main:Gcc
+
     @ProgrammingTools-Main:Make
 ALLOWEDLOCALTOOLS
     name: Configure
