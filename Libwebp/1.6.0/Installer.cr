@@ -4,7 +4,7 @@ class Target < ISM::Software
         super
 
         runLocalTool(name: "Autogen",
-                     path: buildPath)
+                     path: inSourceBuildPath)
 
         runLocalTool(name: "Configure",
                      arguments: "--prefix=/usr          \
@@ -14,20 +14,20 @@ class Target < ISM::Software
                                  --enable-libwebpextras  \
                                  --enable-swap-16bit-csp \
                                  --disable-static",
-                     path: buildPath)
+                     path: inSourceBuildPath)
     end
 
     def build
         super
 
-        runMakeCommand(path: buildPath)
+        runMakeCommand(path: inSourceBuildPath)
     end
     
     def prepareInstallation
         super
 
         runMakeCommand( arguments:  "DESTDIR=#{stagedPath} install",
-                    path:       buildPath)
+                    path:       inSourceBuildPath)
     end
 
 end

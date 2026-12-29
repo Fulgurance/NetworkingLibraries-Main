@@ -9,20 +9,20 @@ class Target < ISM::Software
                                  --with-openssl              \
                                  --enable-threaded-resolver  \
                                  --with-ca-path=/etc/ssl/certs",
-                     path: buildPath)
+                     path: inSourceBuildPath)
     end
 
     def build
         super
 
-        runMakeCommand(path: buildPath)
+        runMakeCommand(path: inSourceBuildPath)
     end
     
     def prepareInstallation
         super
 
         runMakeCommand( arguments:  "DESTDIR=#{stagedPath} install",
-                    path:       buildPath)
+                    path:       inSourceBuildPath)
     end
 
 end
