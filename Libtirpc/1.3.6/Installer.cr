@@ -3,6 +3,10 @@ class Target < ISM::Software
     def configure
         super
 
+        replaceFileText(path: "#{inSourceBuildPath}/src/Makefile.in",
+                        text: "CFLAGS = @CFLAGS@",
+                        newText: "CFLAGS = @CFLAGS@ -std=gnu17")
+
         runLocalTool(name: "Configure",
                      arguments: "--prefix=/usr      \
                                  --sysconfdir=/etc   \
